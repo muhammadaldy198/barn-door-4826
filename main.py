@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "Meet One Inch Short, Santa's backup reindeer: measured on the "
-    "barn door since 1939, always just under Rudolph's mark."
+    "Meet One Inch Short, Santa's backup reindeer: marked on the "
+    "barn door since 1939, under Rudolph's line."
 )
 
 
